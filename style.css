@@ -33,6 +33,12 @@ table.hero-info { width: 100%; border-collapse: collapse; background: #000000; c
 table.hero-info th, table.hero-info td { border: 1px solid #555555; padding: 11px 14px; text-align: left; vertical-align: middle; }
 table.hero-info th { font-weight: 700; width: 38%; }
 
+/* Slim page head (inner pages) — white, plain H1 + one-line intro.
+   No logo block, no button, no table. Full hero stays on / and /download/ only. */
+.page-head { background: #ffffff; color: #111111; padding: 32px 0 4px; }
+.page-head h1 { color: #111111; font-size: 34px; line-height: 1.25; font-weight: 800; margin: 0 0 10px; text-align: left; }
+.page-head p { color: #111111; font-size: 18px; margin: 0; }
+
 /* Main content — wide white article */
 main { background: #ffffff; padding-top: 36px; padding-bottom: 48px; }
 h1 { font-size: 34px; line-height: 1.25; margin: 0 0 18px; }
