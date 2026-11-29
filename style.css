@@ -39,6 +39,13 @@ table.hero-info th { font-weight: 700; width: 38%; }
 .page-head h1 { color: #111111; font-size: 34px; line-height: 1.25; font-weight: 800; margin: 0 0 10px; text-align: left; }
 .page-head p { color: #111111; font-size: 18px; margin: 0; }
 
+/* Page hero (29 Nov fix round 2): black hero box on the 4 platform
+   pages — logo + H1 + intro + one button. No app-info table. */
+.page-hero { background: #000000; color: #ffffff; padding: 40px 0 44px; text-align: center; }
+.page-hero .page-hero-logo svg { width: 120px; height: 120px; display: block; margin: 0 auto 18px; }
+.page-hero h1 { color: #ffffff; font-size: 30px; line-height: 1.25; font-weight: 800; margin: 0 0 12px; text-align: center; }
+.page-hero p { color: #dddddd; font-size: 17px; margin: 0 0 22px; }
+
 /* Main content — wide white article */
 main { background: #ffffff; padding-top: 36px; padding-bottom: 48px; }
 h1 { font-size: 34px; line-height: 1.25; margin: 0 0 18px; }
@@ -144,11 +151,19 @@ table.pros-cons tbody tr:nth-child(even) td { background: #f7f7f7; }
 .game-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
 .chip { background: #6D28D9; color: #ffffff; border-radius: 999px; padding: 5px 13px; font-size: 14px; }
 .screenshot-placeholder { border: 2px dashed #9ca3af; border-radius: 8px; background: #f3f4f6; color: #6b7280; text-align: center; padding: 34px 12px; margin: 0 0 18px; font-size: 14px; }
+/* Guide cards are now blog-listing cards (29 Nov fix round 2): the
+   border sits on the card div, the H3 title links, a thumbnail sits
+   on top, and a "Read the guide" link sits at the bottom. */
 .guide-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 20px; }
-.guide-cards a { display: block; border: 1px solid #EDEDED; border-radius: 8px; padding: 14px; background: #ffffff; text-decoration: none; color: #111111; }
-.guide-cards a:hover { border-color: #6D28D9; }
-.guide-cards a strong { display: block; color: #111111; margin-bottom: 4px; }
-.guide-cards a:hover strong { color: #6D28D9; }
+.guide-cards > div { border: 1px solid #EDEDED; border-radius: 8px; padding: 14px; background: #ffffff; }
+.guide-cards .guide-thumb { margin: 0 0 10px; }
+.guide-cards .guide-thumb img { display: block; width: 100%; height: 170px; object-fit: cover; border-radius: 8px; }
+.guide-cards h3 { margin-top: 0; }
+.guide-cards h3 a { color: #111111; text-decoration: none; }
+.guide-cards h3 a:hover { color: #6D28D9; }
+.guide-cards p { margin: 0 0 8px; }
+.guide-cards p:last-child { margin-bottom: 0; }
+.guide-cards .read-more a { color: #6D28D9; font-weight: 700; text-decoration: none; }
 
 /* Footer — black, full-width */
 .site-footer { background: #000000; color: #ffffff; padding: 42px 0 30px; font-size: 15px; }
@@ -192,6 +207,9 @@ body.nav-open .site-logo span { visibility: hidden; }
   h1 { font-size: 28px; }
   h2 { font-size: 22px; }
   .hero-logo svg { width: 140px; height: 140px; }
+  .page-hero { padding: 32px 0 36px; }
+  .page-hero .page-hero-logo svg { width: 100px; height: 100px; }
+  .page-hero h1 { font-size: 26px; }
   .feature-grid, div.pros-cons, .guide-cards { grid-template-columns: 1fr; }
   .steps-box { padding: 16px 18px; }
   .pros { border-right: none; border-bottom: 1px solid #EDEDED; }
