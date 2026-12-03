@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://robloxredeemco2-ai.github.io/roblox-mod-menu-demo/sitemap.xml
+Sitemap: https://robloxmodmenu.github.io/roblox-mod-menu/sitemap.xml
